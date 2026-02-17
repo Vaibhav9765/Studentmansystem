@@ -1,0 +1,553 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VS_Backup\\repos\\Asp Old Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|d:\\vs_backup\\repos\\asp old project\\project\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\feestatement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\feestatement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|d:\\vs_backup\\repos\\asp old project\\project\\adminviewfeestatement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\adminviewfeestatement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\forgetpassword.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\forgetpassword.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\forgetpassword.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\forgetpassword.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\signin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\signin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\signin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\signin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\showstudent.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\showstudent.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\adminwelcome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\adminwelcome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\stuforgetpass.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\stuforgetpass.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\studentloginform.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\studentloginform.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\studentloginform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\studentloginform.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\stuforgetpass.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\stuforgetpass.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\studentdash.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\studentdash.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\site1.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\site1.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\welcome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\welcome.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\site1.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\site1.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\registercourse.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\registercourse.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\showstudent.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\showstudent.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\registercourse.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\registercourse.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\viewprofile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\viewprofile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\demo.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\demo.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\welcome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\welcome.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\viewprofile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\viewprofile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\viewpaymentstatement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\viewpaymentstatement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\viewdeustudent.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\viewdeustudent.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\viewdeustudent.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\viewdeustudent.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\studentdash.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\studentdash.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|D:\\VS_Backup\\repos\\Asp Old Project\\project\\site1.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1AB16F-66F8-4201-B593-DE406846BBAC}|Project\\Project.csproj|solutionrelative:project\\site1.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 26,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Default.aspx",
+              "RelativeDocumentMoniker": "Project\\Default.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Default.aspx",
+              "RelativeToolTip": "Project\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-08T15:13:17.413Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StudentLoginform.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\StudentLoginform.aspx",
+              "RelativeDocumentMoniker": "Project\\StudentLoginform.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\StudentLoginform.aspx",
+              "RelativeToolTip": "Project\\StudentLoginform.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-08T15:13:17.413Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StudentLoginform.aspx.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\StudentLoginform.aspx.cs",
+              "RelativeDocumentMoniker": "Project\\StudentLoginform.aspx.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\StudentLoginform.aspx.cs",
+              "RelativeToolTip": "Project\\StudentLoginform.aspx.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T10:21:08.116Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Welcome.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Welcome.aspx",
+              "RelativeDocumentMoniker": "Project\\Welcome.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Welcome.aspx",
+              "RelativeToolTip": "Project\\Welcome.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-08T15:13:17.424Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Project\\Global.asax.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Global.asax.cs",
+              "RelativeToolTip": "Project\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T21:02:18.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Registercourse.aspx.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Registercourse.aspx.cs",
+              "RelativeDocumentMoniker": "Project\\Registercourse.aspx.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Registercourse.aspx.cs",
+              "RelativeToolTip": "Project\\Registercourse.aspx.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAqwLsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T20:21:27.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SignIn.aspx.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\SignIn.aspx.cs",
+              "RelativeDocumentMoniker": "Project\\SignIn.aspx.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\SignIn.aspx.cs",
+              "RelativeToolTip": "Project\\SignIn.aspx.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAwEIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T19:24:10.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "Project\\Default.aspx.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Default.aspx.cs",
+              "RelativeToolTip": "Project\\Default.aspx.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T18:04:09.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Registercourse.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Registercourse.aspx",
+              "RelativeDocumentMoniker": "Project\\Registercourse.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Registercourse.aspx",
+              "RelativeToolTip": "Project\\Registercourse.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-12T19:56:23.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Site1.Master.designer.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Site1.Master.designer.cs",
+              "RelativeDocumentMoniker": "Project\\Site1.Master.designer.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Site1.Master.designer.cs",
+              "RelativeToolTip": "Project\\Site1.Master.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:50:41.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminViewfeeStatement.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\AdminViewfeeStatement.aspx",
+              "RelativeDocumentMoniker": "Project\\AdminViewfeeStatement.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\AdminViewfeeStatement.aspx",
+              "RelativeToolTip": "Project\\AdminViewfeeStatement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-12T19:39:04.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "demo.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\demo.aspx",
+              "RelativeDocumentMoniker": "Project\\demo.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\demo.aspx",
+              "RelativeToolTip": "Project\\demo.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-12T19:14:43.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminWelcome.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\AdminWelcome.aspx",
+              "RelativeDocumentMoniker": "Project\\AdminWelcome.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\AdminWelcome.aspx",
+              "RelativeToolTip": "Project\\AdminWelcome.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-12T19:11:41.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ShowStudent.aspx.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ShowStudent.aspx.cs",
+              "RelativeDocumentMoniker": "Project\\ShowStudent.aspx.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ShowStudent.aspx.cs",
+              "RelativeToolTip": "Project\\ShowStudent.aspx.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAAwJsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:00:02.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ShowStudent.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ShowStudent.aspx",
+              "RelativeDocumentMoniker": "Project\\ShowStudent.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ShowStudent.aspx",
+              "RelativeToolTip": "Project\\ShowStudent.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-12T18:56:35.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ForgetPassword.aspx.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ForgetPassword.aspx.cs",
+              "RelativeDocumentMoniker": "Project\\ForgetPassword.aspx.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ForgetPassword.aspx.cs",
+              "RelativeToolTip": "Project\\ForgetPassword.aspx.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwDIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:01:27.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StuForgetPass.aspx.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\StuForgetPass.aspx.cs",
+              "RelativeDocumentMoniker": "Project\\StuForgetPass.aspx.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\StuForgetPass.aspx.cs",
+              "RelativeToolTip": "Project\\StuForgetPass.aspx.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAqwEIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:00:50.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FeeStatement.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\FeeStatement.aspx",
+              "RelativeDocumentMoniker": "Project\\FeeStatement.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\FeeStatement.aspx",
+              "RelativeToolTip": "Project\\FeeStatement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-12T16:55:01.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ForgetPassword.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ForgetPassword.aspx",
+              "RelativeDocumentMoniker": "Project\\ForgetPassword.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ForgetPassword.aspx",
+              "RelativeToolTip": "Project\\ForgetPassword.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-12T16:53:01.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Site1.Master",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Site1.Master",
+              "RelativeDocumentMoniker": "Project\\Site1.Master",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Site1.Master",
+              "RelativeToolTip": "Project\\Site1.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-12T10:59:59.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ViewProfile.aspx.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ViewProfile.aspx.cs",
+              "RelativeDocumentMoniker": "Project\\ViewProfile.aspx.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ViewProfile.aspx.cs",
+              "RelativeToolTip": "Project\\ViewProfile.aspx.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T11:20:40.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ViewProfile.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ViewProfile.aspx",
+              "RelativeDocumentMoniker": "Project\\ViewProfile.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ViewProfile.aspx",
+              "RelativeToolTip": "Project\\ViewProfile.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-12T11:19:54.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "StudentDash.Master.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\StudentDash.Master.cs",
+              "RelativeDocumentMoniker": "Project\\StudentDash.Master.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\StudentDash.Master.cs",
+              "RelativeToolTip": "Project\\StudentDash.Master.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T10:46:12.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Web.config",
+              "RelativeDocumentMoniker": "Project\\Web.config",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Web.config",
+              "RelativeToolTip": "Project\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-12T10:40:49.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StudentDash.Master",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\StudentDash.Master",
+              "RelativeDocumentMoniker": "Project\\StudentDash.Master",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\StudentDash.Master",
+              "RelativeToolTip": "Project\\StudentDash.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-12T10:27:03.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SignIn.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\SignIn.aspx",
+              "RelativeDocumentMoniker": "Project\\SignIn.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\SignIn.aspx",
+              "RelativeToolTip": "Project\\SignIn.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-08T15:13:17.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StuForgetPass.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\StuForgetPass.aspx",
+              "RelativeDocumentMoniker": "Project\\StuForgetPass.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\StuForgetPass.aspx",
+              "RelativeToolTip": "Project\\StuForgetPass.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-08T15:13:17.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Site1.Master.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Site1.Master.cs",
+              "RelativeDocumentMoniker": "Project\\Site1.Master.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Site1.Master.cs",
+              "RelativeToolTip": "Project\\Site1.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T21:29:24.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ViewPaymentStatement.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ViewPaymentStatement.aspx",
+              "RelativeDocumentMoniker": "Project\\ViewPaymentStatement.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ViewPaymentStatement.aspx",
+              "RelativeToolTip": "Project\\ViewPaymentStatement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-08T15:13:17.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ViewdeuStudent.aspx",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ViewdeuStudent.aspx",
+              "RelativeDocumentMoniker": "Project\\ViewdeuStudent.aspx",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ViewdeuStudent.aspx",
+              "RelativeToolTip": "Project\\ViewdeuStudent.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-02-08T15:13:17.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ViewdeuStudent.aspx.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ViewdeuStudent.aspx.cs",
+              "RelativeDocumentMoniker": "Project\\ViewdeuStudent.aspx.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\ViewdeuStudent.aspx.cs",
+              "RelativeToolTip": "Project\\ViewdeuStudent.aspx.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAIA5wDcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T15:13:17.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Welcome.aspx.cs",
+              "DocumentMoniker": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Welcome.aspx.cs",
+              "RelativeDocumentMoniker": "Project\\Welcome.aspx.cs",
+              "ToolTip": "D:\\VS_Backup\\repos\\Asp Old Project\\Project\\Welcome.aspx.cs",
+              "RelativeToolTip": "Project\\Welcome.aspx.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T15:13:17.282Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

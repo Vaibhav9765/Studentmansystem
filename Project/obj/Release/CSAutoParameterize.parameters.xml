@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="Userconn-Web.config Connection String" description="Userconn Connection String used in web.config by the application to access the database." defaultValue="Server=db41707.databaseasp.net;&#xD;&#xA;                           Database=db41707;&#xD;&#xA;                           User Id=db41707;&#xD;&#xA;                           Password=zH+3D?9keZ_7;&#xD;&#xA;                           Encrypt=True;&#xD;&#xA;                           TrustServerCertificate=True;" tags="SqlConnectionString">
+    <parameterEntry kind="XmlFile" scope="D:\\VS_Backup\\repos\\Asp\ Old\ Project\\Project\\obj\\Release\\Package\\PackageTmp\\Web\.config$" match="/configuration/connectionStrings/add[@name='Userconn']/@connectionString" />
+  </parameter>
+</parameters>
